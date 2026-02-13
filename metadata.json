@@ -1,0 +1,7 @@
+{
+  "name": "PersonaStyle AI",
+  "description": "Transform your portrait into three distinct social media styles: Luxury, Casual Influencer, and Creative Artistic, while maintaining your exact facial identity.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
